@@ -6,7 +6,8 @@ about Bitcoin and AI agents next week.
 
 Grounded in the live price fetched 2026-12-05 ~09:16 WIB (CoinGecko):
 Bitcoin $44,655, down ~14.6% in 24h — a sharp crash week, so the bold
-call is a violent bounce led by AI agents buying the dip.
+call is the crash continuing: Bitcoin slides further to $38,000 and
+the AI agents that called the bottom eat their words.
 """
 
 import os
